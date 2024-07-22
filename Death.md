@@ -1,0 +1,1 @@
+When you die, the game resets. Simple as that. Sources of death come from going out-of bounds, or touching lethal objects. Sometime in the future there will be a healthbar so everything just doesn't automatically kill you when you touch it.
