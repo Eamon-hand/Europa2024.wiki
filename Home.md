@@ -1,1 +1,1 @@
-TODO: add stuff here when it actually exists
+Europa is a game protoype that I am currently making. It may or may not become a real game someday, but right about now, it doesn't even have its art assets. Don't keep your eyes peeled for a full release anytime soon.
