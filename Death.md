@@ -1,1 +1,1 @@
-When you die, the game resets. Simple as that. Sources of death come from going out-of bounds, or touching lethal objects. Sometime in the future there will be a healthbar so everything just doesn't automatically kill you when you touch it.
+When you die, the game resets. Simple as that. Sources of death come from going out-of bounds, or touching lethal objects. upon dying, a death screen will pop up where you can choose to either respawn or quit the game. Sometime in the future there will be a healthbar so everything just doesn't automatically kill you when you touch it.
