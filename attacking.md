@@ -1,0 +1,1 @@
+if you push left click on the mouse button, then it shoots the mmonsters and they die. yeah.
