@@ -1,1 +1,1 @@
-Europa is a game protoype that I am currently making. It may or may not become a real game someday, but right about now, it doesn't even have its art assets. Don't keep your eyes peeled for a full release anytime soon.
+Europa is a game protoype that I am currently making. It may or may not become a real game someday, but right about now, it is incrediably barebones, and definetly needs a reboot or much more time in the oven I don't have to become a fully-fledged game. Don't keep your eyes peeled for a full release anytime soon.
