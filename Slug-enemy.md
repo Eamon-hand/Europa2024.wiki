@@ -1,0 +1,1 @@
+He moves back and forth, and if you touch him, it hurts. He has 5 health and a speed of 2 by default, but this varies depending on how long his patrol track is, in order to make all the slugs move somewhat at the same speed.
